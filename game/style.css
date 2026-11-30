@@ -1,0 +1,26 @@
+/* Ember Clash — page style. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #12081f; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { text-align: center; padding: 12px; }
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 3px solid #4a1e52;
+  border-radius: 10px;
+  background: #1b1035;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+#hint {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #b9a8d6;
+}
